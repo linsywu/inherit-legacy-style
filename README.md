@@ -24,7 +24,7 @@ When you drop an AI coding agent onto a hand-written legacy project, the model's
 
 ```bash
 # Clone into your Claude Code skills directory
-git clone https://github.com/YOUR_USERNAME/inherit-legacy-style.git ~/.claude/skills/inherit-legacy-style
+git clone https://github.com/wulinzai/inherit-legacy-style.git ~/.claude/skills/inherit-legacy-style
 ```
 
 Then reload plugins in Claude Code (`/reload-plugins`) or restart the session.
@@ -74,7 +74,7 @@ MIT
 ### 安装
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/inherit-legacy-style.git ~/.claude/skills/inherit-legacy-style
+git clone https://github.com/wulinzai/inherit-legacy-style.git ~/.claude/skills/inherit-legacy-style
 ```
 
 在 Claude Code 中 `/reload-plugins` 或重启会话即可。
